@@ -38,6 +38,9 @@
 ```
 </details>
 
+### Preprints
+* **Xiaonan Wang** *Text-to-SVG Generation via Guided Diffusion*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25032975.svg)](https://doi.org/10.5281/zenodo.25032975)
+
 ### Published Open-Source Software (OSS)[^1]
 * **Xiaonan (Nice) Wang**. *Bitmap2SVG: A library to convert bitmaps to SVG using C++ and OpenCV*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18799889.svg)](https://doi.org/10.5281/zenodo.18799889)
 
