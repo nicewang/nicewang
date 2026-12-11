@@ -57,6 +57,43 @@
 ```
 </details>
 
+### Technical Reports
+
+* **Xiaonan Wang** *Hybrid UAV Waypoint Tracking Simulation, Results Analysis and Optimization*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/ZENODO.25061822.svg)](https://doi.org/10.5281/ZENODO.25061822)
+
+<details>
+<summary>Click to Copy BibTeX Citation</summary>
+
+```BibTex
+@techreport{wang2026pid,
+  author      = {Wang, Xiaonan},
+  title       = {Hybrid UAV Waypoint Tracking Simulation, Results Analysis and Optimization},
+  institution = {Zenodo},
+  year        = {2026},
+  type        = {Technical Report},
+  doi         = {10.5281/ZENODO.25061822},
+  url         = {https://doi.org/10.5281/ZENODO.25061822}
+}
+```
+</details>
+
+* **Xiaonan Wang** *Hybrid Cascaded MPC UAV System and Corresponding Waypoint Tracking Simulation*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/ZENODO.25084925.svg)](https://doi.org/10.5281/ZENODO.25084925)
+
+<details>
+<summary>Click to Copy BibTeX Citation</summary>
+
+```BibTex
+@techreport{wang2026mpc,
+  author        = {Wang, Xiaonan},
+  title         = {Hybrid Cascaded MPC UAV System and Corresponding Waypoint Tracking Simulation},
+  institution   = {Zenodo},
+  year          = {2026},
+  type          = {Technical Report},
+  doi           = {10.5281/ZENODO.25084925},
+  url           = {https://zenodo.org/doi/10.5281/zenodo.25084925}
+```
+</details>
+
 ### Published Open-Source Software (OSS)[^1]
 * **Xiaonan (Nice) Wang**. *Bitmap2SVG: A library to convert bitmaps to SVG using C++ and OpenCV*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18799889.svg)](https://doi.org/10.5281/zenodo.18799889)
 
@@ -71,6 +108,24 @@
   note         = {Accessed: 2026-02-27},
   year         = {2026},
   doi          = {10.5281/zenodo.18799889}
+}
+```
+</details>
+
+* **Xiaonan (Nice) Wang**. *Basic Model Predictive Control Python Lib: Simple Box-Constrained {QP} Form {MPC} Solver*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25053111.svg)](https://doi.org/10.5281/zenodo.25053111)
+
+<details>
+<summary>BibTeX Citation</summary>
+
+```BibTex
+@misc{wang2026mpc,
+  author       = {Wang, Xiaonan},
+  title        = {Basic Model Predictive Control Python Lib: Simple Box-Constrained {QP} Form {MPC} Solver},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v0.1.1.2},
+  doi          = {10.5281/zenodo.25053111},
+  note         = {Software, DOI: 10.5281/zenodo.25053111}
 }
 ```
 </details>
