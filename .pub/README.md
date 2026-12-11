@@ -112,7 +112,7 @@
 ```
 </details>
 
-* **Xiaonan (Nice) Wang**. *Basic Model Predictive Control Python Lib: Simple Box-Constrained {QP} Form {MPC} Solver*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25053111.svg)](https://doi.org/10.5281/zenodo.25053111)
+* **Xiaonan (Nice) Wang**. *Basic model predictive control python lib: Simple box-constrained QP form MPC solver*. Zenodo, 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25053111.svg)](https://doi.org/10.5281/zenodo.25053111)
 
 <details>
 <summary>BibTeX Citation</summary>
